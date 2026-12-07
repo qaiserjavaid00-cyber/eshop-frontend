@@ -1,6 +1,7 @@
 import axios from "axios"
 // const BASE_URL = "http://localhost:8000";
-const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
+// const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 export const createProductAPI = async (proData) => {
 
@@ -14,8 +15,6 @@ export const createProductAPI = async (proData) => {
     return response.data;
 
 }
-
-
 
 //////get alll ptroducst
 

@@ -10,8 +10,8 @@ import FlashSaleSkeleton from "./skeletons/FlashSaleSkeleton";
 
 const FlashDeals = () => {
     const { data, isError, error, isLoading } = useFlashProducts();
-    // console.log("data ", data)
-    // console.log("error ", error)
+    console.log("flahs deals ", data)
+    console.log("flash error ", error)
     if (isLoading) {
         return (
             <section className="mb-10">

@@ -1,8 +1,8 @@
 // src/Api/couponApi.js
 import axios from "axios";
 // const BASE_URL = "http://localhost:8000";
-const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
-
+// const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 export const createCouponAPI = async (couponData) => {
     const { data } = await axios.post(
         `${BASE_URL}/coupon/create`,

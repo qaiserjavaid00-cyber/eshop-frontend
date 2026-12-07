@@ -1,8 +1,8 @@
 import axios from "axios";
 
 // const BASE_URL = "http://localhost:8000";
-const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
-
+// const BASE_URL = "https://eshop-backend-production-edc1.up.railway.app";
+const BASE_URL = import.meta.env.VITE_BASE_URL;
 
 // GET all heroes (admin) or active heroes (frontend)
 export const getHeroesAPI = async (activeOnly = false) => {
